@@ -1,0 +1,4 @@
+AuthType Basic
+AuthName "Restricted Content"
+AuthUserFile /home8/arockhil/public_html/files/.htpasswd
+Require valid-user
